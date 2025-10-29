@@ -8,7 +8,7 @@ This repository contains the official modding tools and example projects that yo
 
 Keep in mind that Unity is **not required** for all types of mods. You can start creating mods [[right away|Quick start]], without any additional tools. Many aspects of the game - such as [[modifying existing blueprints|Blueprints#modifying-blueprints]], [[adding translations|Translations]], or adjusting game balance - can be done simply by editing JSON and DLL files.  
 
-On the other hand, **Unity modding tools** simplify and automate much of the process of creating mods for Timberborn. They handle tasks such as importing game DLLs and assets, building AssetBundles, and packaging your mod for distribution. You can read more about the setup process [[here|Unity setup]].
+On the other hand, our **Unity modding tools** simplify and automate much of the process of creating mods for Timberborn. They handle tasks such as importing game DLLs and assets, building AssetBundles, and packaging your mod for distribution. You can read more about the setup process [[here|Unity setup]].
 
 This documentation covers both workflows: creating mods through Unity and working directly with the system files.
 
