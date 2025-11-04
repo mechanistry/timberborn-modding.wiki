@@ -58,6 +58,6 @@ Some of the game's assets are stored as zipped files within the game’s install
 
 <div align="center">
 
-← [[Translations]] | [[Unity setup]] →
+← [[Translations]] | [[Debugging]] →
 
 </div>

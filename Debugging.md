@@ -44,6 +44,6 @@ If you want to see how a certain entity is defined, there is a `Show Blueprint` 
 
 <div align="center">
 
-← [[User interface]]
+← [[User interface]] | [[Unity setup]] →
 
 </div>

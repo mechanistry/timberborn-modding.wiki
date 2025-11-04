@@ -168,7 +168,7 @@ You can see an example of both of these in the UXML below:
 
 <div align="center">
 
-← [[Timberborn architecture]] | [[Debugging]] →
+← [[Timberborn architecture]]
 
 </div>
 

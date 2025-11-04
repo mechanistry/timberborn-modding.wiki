@@ -8,6 +8,7 @@ Basics
 * [[Blueprints]]
 * [[Translations]]
 * [[Assets]]
+* [[Debugging]]
 
 Unity modding tools
 * [[Unity setup]]
@@ -19,4 +20,3 @@ Coding
 * [[Coding basics]]
 * [[Timberborn architecture]]
 * [[User interface]]
-* [[Debugging]]

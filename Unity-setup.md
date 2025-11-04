@@ -43,6 +43,6 @@ Remember to update the package to the latest version from time to time. If you w
 
 <div align="center">
 
-← [[Assets]] | [[Asset importer]] →
+← [[Debugging]] | [[Asset importer]] →
 
 </div>
