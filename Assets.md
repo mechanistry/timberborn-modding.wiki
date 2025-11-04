@@ -47,6 +47,15 @@ Some asset types, notably **materials** and **sounds**, can only be added by pla
 
 ---
 
+## Accessing game assets
+
+Some of the game's assets are stored as zipped files within the game’s installation folder. These include Blueprints, localizations, shaders, and UI elements. You can find them here:
+
+- **Windows:** `<installation_path>/Timberborn_Data/StreamingAssets/`
+- **macOS:** `<installation_path>/Contents/Resources/Data/StreamingAssets/`
+
+---
+
 <div align="center">
 
 ← [[Translations]] | [[Unity setup]] →

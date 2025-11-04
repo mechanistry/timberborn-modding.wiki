@@ -1,4 +1,7 @@
-Modding tools will automatically set up your IDE to work with Timberborn’s code. However, if you want to create mods without using Unity, you can also create your own C# project and manually reference the game’s DLLs. More information on where to find them can be found [[here|Asset-importer#how-to-retrieve-these-files-without-using-modding-tools]].
+Modding tools will automatically set up your IDE to work with Timberborn’s code. However, if you want to create mods without using Unity, you can also create your own C# project and manually reference the game’s DLLs. You can find them here:
+
+- **Windows:** `<installation_path>/Timberborn_Data/Managed/`
+- **macOS:** `<installation_path>/Contents/Resources/Data/Managed/`
 
 After building your project, place the output DLLs anywhere in your mod’s directory. The game will automatically detect and load them during startup.
 

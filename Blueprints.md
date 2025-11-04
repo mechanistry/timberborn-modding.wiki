@@ -37,6 +37,24 @@ And it looks like that:
 
 ---
 
+You can use Blueprints to add or modify:
+
+* Buildings
+* Factions
+* Needs
+* Goods
+* Recipes
+* Key bindings
+* And more, the list is constantly expanding
+
+You can take a quick look at the built-in Blueprints by using the in-game [[Show Blueprint|Debugging#Blueprint viewer]] feature.
+
+To access all of them at once, you can either extract them [[from the game’s build|Assets#Accessing game assets]] or retrieve them using the modding tools' [[Asset importer]].
+
+The [[Quick start]] example also demonstrates some of the most common uses of Blueprints.
+
+---
+
 ## Structure
 
 ### Specs
@@ -187,20 +205,6 @@ If you apply the change shown above to any workplace that makes its workers wear
 If multiple mods modify the same Blueprint, the **loading priority** determines the order in which changes are applied. The mod with the highest priority applies its changes first.
 
 If a file name ends with `.optional.blueprint.json` (for example, `Need.Beaver.Sport.optional.blueprint.json`), it modifies an existing Blueprint only if that Blueprint already exists in the base game or another mod. Otherwise, it is ignored. This allows for compatibility between mods.
-
----
-
-You can use Blueprints to add or modify:
-
-* Buildings
-* Factions
-* Needs
-* Goods
-* Recipes
-* Key bindings
-* And more, the list is constantly expanding
-
-[[Click here|Asset-importer#how-to-retrieve-these-files-without-using-the-modding-tools]] to learn how to retrieve all built-in Blueprints used by the game.
 
 ---
 

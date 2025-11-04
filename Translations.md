@@ -30,7 +30,7 @@ Beaver.Homeless,Homeless,Signifies that the beaver has no home
 
 Each entry is called a **loc key**. Loc keys can be referenced from multiple places in the project, including code, Blueprints, and UI.
 
-[[Here|Asset importer#How to retrieve these files without using modding tools]] you can learn how to acquire all localization files used by the game.
+[[Here|Assets#Accessing game assets]] you can learn how to acquire all localization files used by the game.
 
 ---
 

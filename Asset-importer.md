@@ -12,7 +12,7 @@ Note that the modding tools come with a **code publicizer**, which means your mo
 
 ### Assets
 
-Some of the game’s assets are imported during this process:
+[[Shared game assets|Assets#Accessing game assets]] are imported during this process:
 
 * **Blueprints** – provide insight into how most game elements are defined.  
   They are placed at the same relative paths the game uses (relative to the `Resources` directory).  
@@ -30,20 +30,6 @@ All these assets are stored under `Assets/Tools/ImportedAssets`.
 ### Editor tools
 
 These are internal tools used by the developers during game production, mostly connected to the [[Blueprint editor]], which will help you to create and tweak Blueprints. They are also placed under `Assets/Tools/ImportedAssets`.
-
----
-
-## How to retrieve these files without using the modding tools?
-
-Assets are stored in ZIP files inside the game’s build:
-
-- **Windows:** `<build_path>/Timberborn_Data/StreamingAssets/`
-- **macOS:** `<build_path>/Contents/Resources/Data/StreamingAssets/`
-
-DLL files can be found in:
-
-- **Windows:** `<build_path>/Timberborn_Data/Managed/`
-- **macOS:** `<build_path>/Contents/Resources/Data/Managed/`
 
 ---
 

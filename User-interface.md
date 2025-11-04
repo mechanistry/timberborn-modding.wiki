@@ -1,6 +1,6 @@
 Timberborn's user interface (UI) is built using Unity’s [[UI Toolkit|https://docs.unity3d.com/6000.2/Documentation/Manual/UIElements.html]].
 
-It is defined by **UXML** (structure of elements) and **USS** (style of elements) files that are [[imported|Asset-importer#assets]] by the modding tools but can also be [[retrieved|Asset-importer#how-to-retrieve-these-files-without-using-the-modding-tools]] from the game’s build. Note that in modding tools these files have a `.txt` extension added to prevent errors and warnings caused by missing images.
+It is defined by **UXML** (structure of elements) and **USS** (style of elements) files that are [[imported|Asset-importer#assets]] by the modding tools but can also be [[retrieved|Assets#Accessing game assets]] from the game’s build. Note that in modding tools these files have a `.txt` extension added to prevent errors and warnings caused by missing images.
 
 ---
 
