@@ -37,7 +37,8 @@ After uploading, a `workshop_data.json` file will be generated in your mod’s d
   "Visibility": "Public",
   "UpdateDescription": false,
   "UpdateVisibility": false,
-  "UpdatePreview": false
+  "UpdatePreview": false,
+  "Tags": []
 }
 ```
 

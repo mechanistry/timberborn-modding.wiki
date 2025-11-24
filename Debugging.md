@@ -26,7 +26,9 @@ In addition, it enables several useful keyboard shortcuts, such as `4`, `5`, `7`
 
 ## Debug mode
 
-Debug mode can be toggled using **Shift + Alt + X**. Its main feature is a panel with detailed information about game systems.
+Debug mode can be toggled using **Shift + Alt + X**. It opens two panels that are particularly useful when testing your mod:
+* **Debug mode panel** - displays diagnostics for various game systems, such as water, terrain, and time.
+* **Object debugger** - lets you inspect the values of fields for all singletons or components of a selected entity.
 
 <div align="center">
   <img width="960" src="images/debug-mode.png" />
