@@ -3,7 +3,7 @@ You can modify and extend many aspects of the game without using code, Unity, or
 For example, the game stores the Blueprint for the Log good in this file:
 
 ```
-Blueprints/Goods/Good.Log.blueprint.json
+Goods/Good.Log.blueprint.json
 ```
 
 And it looks like that:
@@ -175,7 +175,7 @@ Example - modifying carrots:
   }
 }
 ```
-If you place this in `Blueprints/Goods/Good.Carrot.blueprint.json`, carrots will become twice as heavy and will satisfy thirst in addition to hunger.
+If you place this in `Goods/Good.Carrot.blueprint.json`, carrots will become twice as heavy and will satisfy thirst in addition to hunger.
 
 To use the `#remove` keyword, you need to specify the entire object you want to remove from an array. For example, the Blueprint shown below will remove the Plank cost of a building if the building it modifies requires 10 Planks to be built.
 ```json

@@ -8,6 +8,14 @@ Keep in mind that many mods do not require Unity. For example, [[modifying exist
 
 ---
 
+## Branches
+
+The main branch of the Unity modding tools is kept up to date with the latest game version, including the Experimental branch.
+
+If you want to create mods for the Stable version of the game, and it differs from the Experimental version, you can switch to the appropriate update branch. For example, if version 1.1 is being tested on the Experimental branch, you can switch to the update-1.0 branch to create mods for the Stable 1.0 release.
+
+---
+
 ## Quick start
 
 1. Download **Unity Hub** and use it to install the same Unity version specified in [this file](https://github.com/mechanistry/timberborn-modding/blob/main/ProjectSettings/ProjectVersion.txt).

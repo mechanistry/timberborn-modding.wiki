@@ -2,6 +2,8 @@
 
 This repository contains the official modding tools and example projects that you can open in the **Unity Engine** to begin creating your own mods right away. It includes working examples demonstrating different aspects of modding - from adding new buildings and custom scripts to modifying existing game systems - to help you quickly get familiar with Timberborn’s modding workflow.
 
+Please note that this documentation is kept up to date with the latest game version, including the Experimental branch. This often means that it might not be fully compatible with the Stable version of the game. Refer to your store’s guide for information on how to switch between the Stable and Experimental branches.
+
 ---
 
 ## Workflow

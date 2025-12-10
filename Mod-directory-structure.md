@@ -10,12 +10,9 @@ Documents/
         └── MyFirstMod/
             ├── AssetBundles/
             │   └── ModAssets.assets
-            ├── Blueprints/
-            │   ├── Goods/
-            │   │   ├── Good.Berries.json
-            │   │   └── Good.Moonshine.json
-            │   └── Recipes/
-            │       └── Recipe.Antidote.json
+            ├── Goods/
+            │   ├── Good.Berries.json
+            │   └── Good.Moonshine.json
             ├── Localizations/
             │   └── enUS_myMod.csv
             ├── Materials/
@@ -25,6 +22,8 @@ Documents/
             │               ├── BeaverAdult1.Folktails.png
             │               ├── BeaverAdult2.Folktails.png
             │               └── BeaverAdult3.Folktails.png
+            ├── Recipes/
+            │   └── Recipe.Antidote.json
             ├── Sprites/
             │   └── Goods/
             │       ├── MoonshineIcon.png

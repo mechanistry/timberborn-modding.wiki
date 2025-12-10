@@ -22,7 +22,7 @@ You can test it immediately by enabling [[dev-mode|Debugging#dev-mode]] with `Sh
 
 Your mod was created at the `Documents/Timberborn/Mods` path, where all local mods should be stored. Inside it, you’ll find all the assets used to define your mod: model, icons, English localization, and Blueprints. Let’s focus on the latter, as Blueprints define nearly everything in the game and are therefore the main tool for modders.
 
-Inside the `Blueprints/Recipes` directory, you’ll find the `Recipe.BerryBun.blueprint.json` file. It defines the recipe for **Berry Buns** added by this mod. It specifies what is consumed and produced, the duration of the process, and UI-related properties - icon and display name.
+Inside the `Recipes` directory, you’ll find the `Recipe.BerryBun.blueprint.json` file. It defines the recipe for **Berry Buns** added by this mod. It specifies what is consumed and produced, the duration of the process, and UI-related properties - icon and display name.
 
 Water might be helpful in preparing dough, so let’s add it as an additional ingredient to the recipe. Find this section:
 
