@@ -31,6 +31,15 @@ Just like images, Timbermesh files can be loaded directly from disk, so they may
 
 The [[Example building|Mod-templates#example-building]] template includes a raw `.blend` file of a building ready to be exported to a Timbermesh file (you can read more about this in the [Timbermesh documentation](https://github.com/mechanistry/timbermesh)).
 
+Additionally, you can download a collection of example models [here](https://drive.google.com/file/d/1ormVEVFBRQ7ahIJcXFKcERh1JlKPK0qr/view?usp=drive_link). This file contains models of selected in-game buildings and plants that can be used as references or modified and included in your mod. It also showcases examples of simple animations, building slots, and texturing.
+
+To export `.blend` collections to the `Timbermesh` format supported by the game, make sure to install the [Timbermesh Blender plugin](https://github.com/mechanistry/timbermesh/wiki/Timbermesh-Blender-Plugin-manual).
+
+<div align="center">
+  <img width="942" src="images/aquatic-farmhouse-model.png" />
+  <br><br>
+</div>
+
 ---
 
 ## AssetBundles
