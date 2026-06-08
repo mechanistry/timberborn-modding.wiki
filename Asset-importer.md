@@ -18,6 +18,8 @@ Note that the modding tools come with a **code publicizer**, which means your mo
   They are placed at the same relative paths the game uses (relative to the `Resources` directory).  
   If you want to modify any of these, you must preserve that path.
 
+* **Example 3D models** – a Timbermesh file with selected models.
+
 * **Localizations** – CSV files containing all in-game translations.  
   Useful if you want to change or add new text, or even translate the game into a completely new language.
 

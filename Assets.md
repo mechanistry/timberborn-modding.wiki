@@ -31,7 +31,7 @@ Just like images, Timbermesh files can be loaded directly from disk, so they may
 
 The [[Example building|Mod-templates#example-building]] template includes a raw `.blend` file of a building ready to be exported to a Timbermesh file (you can read more about this in the [Timbermesh documentation](https://github.com/mechanistry/timbermesh)).
 
-Additionally, you can download a collection of example models [here](https://drive.google.com/file/d/1ormVEVFBRQ7ahIJcXFKcERh1JlKPK0qr/view?usp=drive_link). This file contains models of selected in-game buildings and plants that can be used as references or modified and included in your mod. It also showcases examples of simple animations, building slots, and texturing.
+Additionally, you can find `TimberbornExampleModels.blend` file in the game's installation directory (more on this in the last section of this article). This file contains models of selected in-game buildings and plants that can be used as references or modified and included in your mod. It also showcases simple animations, building slots, and texturing.
 
 To export `.blend` collections to the `Timbermesh` format supported by the game, make sure to install the [Timbermesh Blender plugin](https://github.com/mechanistry/timbermesh/wiki/Timbermesh-Blender-Plugin-manual).
 
@@ -58,7 +58,7 @@ Some asset types, notably **materials** and **sounds**, can only be added by pla
 
 ## Accessing game assets
 
-Some of the game's assets are stored as zipped files within the game’s installation folder. These include Blueprints, localizations, shaders, and UI elements. You can find them here:
+Some of the game's assets are stored within the game’s installation folder. These include Blueprints, localization files, shaders, and UI elements packed into ZIP files as well as the `Timbermesh` file with example models. You can find them here:
 
 - **Windows:** `<installation_path>/Timberborn_Data/StreamingAssets/`
 - **macOS:** `<installation_path>/Contents/Resources/Data/StreamingAssets/`
